@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelEase - Your Personal Travel Guide</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fas fa-globe-americas"></i>
+                TravelEase
+            </div>
+            <div class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">About Us</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Contact Us</a></li>
+                <li><a href="#recommendations" class="nav-link" data-section="recommendations">Destinations</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section id="home" class="page-section active">
+        <div class="hero">
+            <div class="hero-content">
+                <h1>Discover Your Next Adventure</h1>
+                <p>Personalized travel recommendations to help you explore the world</p>
+                <a href="#recommendations" class="btn" id="exploreBtn">Explore Destinations</a>
+                <a href="#contact" class="btn btn-outline">Get Custom Recommendations</a>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose TravelEase?</h2>
+                <p>We combine cutting-edge technology with travel expertise to create personalized recommendations just for you</p>
+            </div>
+
+            <div class="search-form">
+                <h3>Find Your Perfect Destination</h3>
+                <form id="travelForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="destinationType">Destination Type</label>
+                            <select id="destinationType">
+                                <option value="">Select Type</option>
+                                <option value="beach">Beach</option>
+                                <option value="temple">Temple</option>
+                                <option value="mountain">Mountain</option>
+                                <option value="city">City</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="country">Country</label>
+                            <select id="country">
+                                <option value="">Select Country</option>
+                                <option value="thailand">SriLanka</option>
+                                <option value="japan">Malasiya</option>
+                                <option value="greece">Greece</option>
+                                <option value="italy">Italy</option>
+                                <option value="mexico">Mexico</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="budget">Budget Range</label>
+                            <select id="budget">
+                                <option value="">Select Budget</option>
+                                <option value="low">Low ($500 - $1000)</option>
+                                <option value="medium">Medium ($1000 - $3000)</option>
+                                <option value="high">High ($3000+)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="travelers">Number of Travelers</label>
+                            <input type="number" id="travelers" min="1" max="20" placeholder="How many people?">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn">Find Recommendations</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="page-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Us</h2>
+                <p>Learn more about our mission, values, and the team behind TravelEase</p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Our Story</h3>
+                    <p>TravelEase was founded in 2015 by a group of travel enthusiasts who believed that planning a trip should be as enjoyable as the journey itself. We noticed that many people struggled to find reliable information and personalized recommendations for their travels.</p>
+                    <p>Our platform combines sophisticated algorithms with human expertise to create tailored travel suggestions that match your preferences, budget, and dreams.</p>
+                    <p>Today, we help thousands of travelers discover new destinations and create unforgettable memories every year.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1531538606174-0f90ff5dce83?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Our team traveling">
+                </div>
+            </div>
+
+            <div class="team-container">
+                <div class="team-member">
+                    <div class="team-img">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80" alt="Team Member">
+                    </div>
+                    <div class="team-info">
+                        <h3>Mr.Nimal Priyasad</h3>
+                        <p>Founder & CEO</p>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="team-img">
+                        <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?ixlib=rb-1.2.1&auto=format&fit=crop&w=644&q=80" alt="Team Member">
+                    </div>
+                    <div class="team-info">
+                        <h3>Mr.Kalpana de silva</h3>
+                        <p>Head of Technology</p>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="team-img">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80" alt="Team Member">
+                    </div>
+                    <div class="team-info">
+                        <h3>Mr.Dharmathilaka</h3>
+                        <p>Travel Expert</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="page-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>Have questions or need personalized recommendations? Reach out to our team</p>
+            </div>
+
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group" id="nameGroup">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" placeholder="Enter your name">
+                            <div class="error-message" id="nameError">Please enter your name</div>
+                        </div>
+                        <div class="form-group" id="emailGroup">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="Enter your email">
+                            <div class="error-message" id="emailError">Please enter a valid email address</div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" placeholder="What is your question about?">
+                    </div>
+                    <div class="form-group" id="messageGroup">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" placeholder="Tell us how we can help you..."></textarea>
+                        <div class="error-message" id="messageError">Please enter your message</div>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <section id="recommendations" class="page-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Destination Recommendations</h2>
+                <p>Discover amazing places based on your preferences</p>
+            </div>
+
+            <div class="recommendation-filters">
+                <button class="filter-btn active" data-filter="all">All Destinations</button>
+                <button class="filter-btn" data-filter="beach">Beaches</button>
+                <button class="filter-btn" data-filter="temple">Temples</button>
+                <button class="filter-btn" data-filter="country">Countries</button>
+            </div>
+
+            <div class="recommendation" data-category="beach">
+                <div class="recommendation-content">
+                    <h3>Beach Destinations</h3>
+                    <p>Relax on pristine sandy beaches with crystal clear waters. Perfect for sunbathing, swimming, and water sports.</p>
+                    <div class="image-gallery">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Tropical Beach">
+                        <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Beach Paradise">
+                    </div>
+                </div>
+            </div>
+
+            <div class="recommendation" data-category="temple">
+                <div class="recommendation-content">
+                    <h3>Temple Destinations</h3>
+                    <p>Explore ancient temples and spiritual sites rich with history and cultural significance.</p>
+                    <div class="image-gallery">
+                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-1.2.1&auto=format&fit=crop&w=1344&q=80" alt="Ancient Temple">
+                        <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Historical Temple">
+                    </div>
+                </div>
+            </div>
+            <div class="recommendation" data-category="country">
+                <div class="recommendation-content">
+                    <h3>Thailand Adventures</h3>
+                    <p>Experience the beauty of Thailand with its vibrant cities, stunning islands, and rich cultural heritage.</p>
+                    <div class="image-gallery">
+                        <img src="https://images.unsplash.com/photo-1528181304800-259b08848526?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Thailand Landscape">
+                        <img src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?ixlib=rb-1.2.1&auto=format&fit=crop&w=1349&q=80" alt="Thai Culture">
+                    </div>
+                </div>
+            </div>
+
+            <div class="recommendation" data-category="country">
+                <div class="recommendation-content">
+                    <h3>Japanese Culture</h3>
+                    <p>Discover the unique blend of ancient traditions and modern technology in Japan.</p>
+                    <div class="image-gallery">
+                        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Japanese Temple">
+                        <img src="https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Tokyo City">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TravelEase</h3>
+                    <p>Your personal travel recommendation platform helping you discover the world's hidden gems.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#recommendations">Destinations</a></li>
+                        <li><a href="#">Travel Tips</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Information</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Travel Street, Sri lanka</li>
+                        <li><i class="fas fa-phone"></i> +94762183219</li>
+                        <li><i class="fas fa-envelope"></i> info@travelease.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 TravelEase. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
